@@ -5,7 +5,7 @@ import { Separator } from "@/components/ui/separator"
 export function Footer() {
   return (
     <footer className="border-t bg-background">
-      <div className="mx-auto max-w-7xl px-6 py-8 md:px-12">
+      <div className="mx-auto max-w-5xl px-6 py-8 md:px-12">
         <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
           <nav className="flex flex-wrap items-center gap-2">
             <Button variant="link" asChild>

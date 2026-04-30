@@ -45,7 +45,7 @@ export function Features() {
 
   return (
     <section className="pt-12 pb-24 md:pt-16 md:pb-32">
-      <div className="mx-auto max-w-7xl px-6 md:px-12">
+      <div className="mx-auto max-w-5xl px-6 md:px-12">
         <div className="flex flex-col items-center text-center">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
             Built for modern creators
